@@ -1,0 +1,14 @@
+{
+    "name": "student-attendance/manager",
+    "description": "A professional student attendance manager.",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "endroid/qr-code": "^4.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
